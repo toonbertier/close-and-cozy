@@ -189,6 +189,9 @@ section{scroll-margin-top:86px;}
 .booking-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;}
 .booking-copy h2{margin-bottom:24px;}
 .booking-copy .t-lead{max-width:500px;}
+.booking-note{max-width:500px;margin-top:18px;}
+.lineup-options{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;}
+.lineup-options li{border:1.5px solid var(--ink);border-radius:99px;padding:9px 14px 8px;background:rgba(251,246,236,.15);}
 .contact-card{background:var(--paper);border:2px solid var(--ink);border-radius:22px;box-shadow:12px 12px 0 var(--ink);padding:10px 26px 26px;}
 .contact-line{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:18px 0;border-bottom:1px solid rgba(20,20,20,.22);}
 .contact-line .t-label{color:rgba(20,20,20,.65);}
