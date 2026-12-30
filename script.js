@@ -56,7 +56,7 @@ if (radio) {
     const t = tracks[index];
     audio.src = t.src;
     titleEl.textContent = t.title;
-    artistEl.textContent = `Get Close & Cozy · ${t.artist}`;
+    artistEl.textContent = `Close & Cozy · ${t.artist}`;
     statusEl.textContent = `${index + 1} / ${tracks.length}`;
     radio.classList.remove('is-unavailable');
     currentEl.textContent = '0:00';
