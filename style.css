@@ -150,7 +150,7 @@ section{scroll-margin-top:86px;}
 .section-head .t-body{max-width:460px;}
 
 .band{background:var(--red);color:var(--oat);}
-.band .eyebrow{color:var(--butter);}
+.band .eyebrow{color:var(--oat);}
 .band .section-head .t-body{color:var(--oat);}
 .members-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
 .member{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);}
@@ -182,11 +182,9 @@ section{scroll-margin-top:86px;}
 .media-item:hover img{transform:scale(1.035);}
 .media-foot{margin-top:32px;}
 
-.booking{background:var(--red);color:var(--oat);}
-.booking .eyebrow{color:var(--butter);}
-.booking .t-h2{color:var(--oat);}
-.booking .t-h2 .accent{color:var(--butter);}
-.booking-copy .t-lead{color:var(--oat);}
+.booking{background:var(--red);color:var(--ink);}
+.booking .eyebrow{color:var(--ink);}
+.booking .t-h2 .accent{color:var(--oat);}
 .contact-card{color:var(--ink);}
 .booking-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;}
 .booking-copy h2{margin-bottom:24px;}
@@ -197,7 +195,7 @@ section{scroll-margin-top:86px;}
 .contact-line .t-h3{text-align:right;}
 .contact-line:hover .t-h3{color:var(--red);}
 .socials{display:flex;gap:10px;flex-wrap:wrap;padding-top:20px;}
-.socials .btn:hover{background:var(--butter);}
+.socials .btn:hover{background:var(--oat);}
 
 /* FOOTER */
 .footer{background:var(--ink);color:var(--oat);padding:46px var(--pad) 34px;}
@@ -265,7 +263,7 @@ body{padding-bottom:88px;}
 .radio-inner{max-width:var(--max);margin:0 auto;padding:12px var(--pad);display:grid;grid-template-columns:1fr minmax(320px,1.4fr) 1fr;gap:28px;align-items:center;}
 .radio-track{display:flex;align-items:center;gap:14px;min-width:0;}
 .radio-cover{flex:none;width:52px;height:52px;border-radius:10px;background:var(--red);color:var(--oat);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:900;font-stretch:115%;font-size:16px;letter-spacing:-.04em;}
-.radio-cover span{font-family:var(--font-accent);font-style:italic;font-weight:400;font-size:1.15em;color:var(--butter);margin:0 1px;}
+.radio-cover span{font-family:var(--font-accent);font-style:italic;font-weight:400;font-size:1.15em;color:var(--ink);margin:0 1px;}
 .radio-meta{min-width:0;}
 .radio-title,.radio-artist{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .radio-title{color:var(--oat);}
@@ -274,9 +272,9 @@ body{padding-bottom:88px;}
 .radio-buttons{display:flex;align-items:center;gap:18px;}
 .radio-btn{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--oat);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:color .15s ease,transform .15s ease;}
 .radio-btn svg{width:20px;height:20px;fill:currentColor;}
-.radio-btn:hover{color:var(--butter);}
+.radio-btn:hover{color:var(--orange);}
 .radio-play{width:44px;height:44px;background:var(--oat);color:var(--ink);}
-.radio-play:hover{background:var(--butter);color:var(--ink);transform:scale(1.05);}
+.radio-play:hover{background:var(--orange);color:var(--ink);transform:scale(1.05);}
 .radio-play svg{width:22px;height:22px;}
 .radio-play .icon-pause{display:none;}
 .radio.is-playing .radio-play .icon-play{display:none;}
@@ -288,7 +286,7 @@ body{padding-bottom:88px;}
 #radio-seek::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:var(--oat);border:0;}
 .radio-side{display:flex;justify-content:flex-end;}
 .radio-status{color:rgba(242,230,208,.6);text-align:right;}
-.radio.is-unavailable .radio-status{color:var(--butter);}
+.radio.is-unavailable .radio-status{color:var(--orange);}
 
 @media(max-width:900px){
   .radio-inner{grid-template-columns:1fr auto;gap:16px;}
