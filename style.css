@@ -160,7 +160,7 @@ section{scroll-margin-top:86px;}
 .member-info{padding:16px 18px 18px;}
 .member-info .t-label{margin-top:6px;color:rgba(20,20,20,.7);}
 
-.repertoire{background:var(--butter);}
+.repertoire{background:var(--orange);}
 .repertoire .eyebrow{color:var(--ink);}
 .genre-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
 .card{background:var(--paper);border:1.5px solid var(--ink);border-radius:16px;padding:24px 24px 26px;box-shadow:6px 6px 0 var(--ink);}
@@ -170,7 +170,7 @@ section{scroll-margin-top:86px;}
 .events{margin-top:48px;border-top:1.5px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:.4fr 1fr;gap:32px;align-items:start;}
 .event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 28px;}
 .event-list li{position:relative;padding-left:18px;}
-.event-list li:before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--red);}
+.event-list li:before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--ink);}
 
 .media{background:var(--oat);}
 .media .eyebrow{color:var(--red);}
@@ -182,8 +182,12 @@ section{scroll-margin-top:86px;}
 .media-item:hover img{transform:scale(1.035);}
 .media-foot{margin-top:32px;}
 
-.booking{background:var(--orange);}
-.booking .eyebrow{color:var(--ink);}
+.booking{background:var(--red);color:var(--oat);}
+.booking .eyebrow{color:var(--butter);}
+.booking .t-h2{color:var(--oat);}
+.booking .t-h2 .accent{color:var(--butter);}
+.booking-copy .t-lead{color:var(--oat);}
+.contact-card{color:var(--ink);}
 .booking-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;}
 .booking-copy h2{margin-bottom:24px;}
 .booking-copy .t-lead{max-width:500px;}
