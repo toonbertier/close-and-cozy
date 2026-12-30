@@ -25,6 +25,7 @@
   --ink:#141414;
   --red:#DE3226;
   --orange:#FF8A1F;
+  --blue:#2947FF;
   --butter:#FFD447;
   --pistachio:#C6E86B;
   --max:1440px;
@@ -104,6 +105,8 @@ section{scroll-margin-top:86px;}
 }
 .btn:hover{transform:translateY(-2px);}
 .btn-red{background:var(--red);color:var(--oat);box-shadow:5px 5px 0 var(--ink);}
+.btn-book{background:var(--blue);color:var(--oat);border-color:var(--ink);box-shadow:5px 5px 0 var(--ink);font-weight:500;}
+.btn-book:hover{background:#1F3BEA;box-shadow:7px 7px 0 var(--ink);}
 .header-cta{box-shadow:4px 4px 0 var(--ink);}
 .btn-ink{background:var(--ink);color:var(--oat);box-shadow:5px 5px 0 var(--red);}
 .btn-ghost{background:transparent;color:var(--ink);}
