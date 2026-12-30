@@ -18,7 +18,7 @@ if (toggle && nav) {
 }
 
 
-// Close & Cozy radio: drop MP3s in assets/audio with these file names.
+// Get Close & Cozy radio: drop MP3s in assets/audio with these file names.
 const tracks = [
   { title: 'Almost Like Being in Love', artist: 'Jazz · live', src: 'assets/audio/01-almost-like-being-in-love.mp3' },
   { title: 'So Easy (To Fall in Love)', artist: 'Soul · live', src: 'assets/audio/02-so-easy.mp3' },
@@ -56,7 +56,7 @@ if (radio) {
     const t = tracks[index];
     audio.src = t.src;
     titleEl.textContent = t.title;
-    artistEl.textContent = `Close & Cozy · ${t.artist}`;
+    artistEl.textContent = `Get Close & Cozy · ${t.artist}`;
     statusEl.textContent = `${index + 1} / ${tracks.length}`;
     radio.classList.remove('is-unavailable');
     currentEl.textContent = '0:00';
